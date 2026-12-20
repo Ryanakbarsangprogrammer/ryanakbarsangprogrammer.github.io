@@ -5,16 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ryan Akbar | IT Student &amp; ML Learner</title>
   <meta name="description" content="Portfolio of Ryan Akbar, an Information Technology student from Indonesia exploring machine learning with Python.">
-  <meta name="theme-color" content="#070b16">
+  <meta name="theme-color" content="#0f100e">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
-
   <header class="site-header" id="site-header">
     <nav class="container nav" aria-label="Main navigation">
       <a href="#top" class="brand">RA<span>.</span></a>
@@ -35,44 +33,41 @@
   <main id="top">
     <section class="hero container">
       <div class="hero-content reveal">
-        <p class="eyebrow">Hi, I'm</p>
-        <h1>Ryan <span class="text-gradient">Akbar</span></h1>
-        <p class="hero-role">Information Technology Student</p>
+        <h1>Ryan <em>Akbar</em></h1>
+        <p class="role">Information Technology Student</p>
         <p class="hero-desc">
           IT student exploring machine learning with Python. Simple, curious,
           and always learning.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">View Projects</a>
-          <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+          <a class="btn btn-solid" href="#projects">View projects</a>
+          <a class="btn btn-line" href="#contact">Get in touch</a>
         </div>
-        <div class="social-row" aria-label="Social media">
-          <a href="https://instagram.com/ryann_akbar_" target="_blank" rel="noreferrer">Instagram</a>
-          <a href="https://github.com/Ryanakbarsangprogrammer" target="_blank" rel="noreferrer">GitHub</a>
+        <div class="hero-links">
+          <a href="https://instagram.com/ryann_akbar_" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Ryanakbarsangprogrammer" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
-      <div class="hero-visual reveal" aria-hidden="true">
-        <div class="avatar-ring">
-          <div class="avatar">RA</div>
-        </div>
-        <div class="float-card float-card-top">
-          <span class="dot"></span> Learning ML with Python
-        </div>
-        <div class="float-card float-card-bottom">
-          <strong>ML</strong> Current focus
-        </div>
-      </div>
+      <aside class="hero-panel reveal" aria-label="Quick facts">
+        <div class="monogram" aria-hidden="true">RA<span>.</span></div>
+        <dl class="hero-facts">
+          <div><dt>Focus</dt><dd>Machine Learning</dd></div>
+          <div><dt>Tools</dt><dd>Python, scikit-learn</dd></div>
+          <div><dt>Based in</dt><dd>Indonesia</dd></div>
+          <div><dt>Status</dt><dd>Student</dd></div>
+        </dl>
+      </aside>
     </section>
 
     <section class="section container" id="about">
       <div class="section-head reveal">
-        <p class="eyebrow">01 — About</p>
-        <h2>About Me</h2>
+        <p class="section-label">About</p>
+        <h2>Learning in the open</h2>
       </div>
       <div class="about-grid">
-        <div class="card about-text reveal">
-          <p>
+        <div class="about-text reveal">
+          <p class="lead">
             IT student exploring machine learning with Python. Simple, curious,
             and always learning.
           </p>
@@ -87,92 +82,90 @@
             step at a time. I'm always happy to learn from others.
           </p>
         </div>
-        <div class="card about-facts reveal">
-          <dl class="facts">
-            <div><dt>Name</dt><dd>Ryan Akbar</dd></div>
-            <div><dt>Location</dt><dd>Indonesia</dd></div>
-            <div><dt>Focus</dt><dd>Machine Learning</dd></div>
-            <div><dt>Status</dt><dd>Student</dd></div>
-          </dl>
-        </div>
+        <dl class="facts reveal">
+          <div><dt>Name</dt><dd>Ryan Akbar</dd></div>
+          <div><dt>Location</dt><dd>Indonesia</dd></div>
+          <div><dt>Focus</dt><dd>Machine Learning</dd></div>
+          <div><dt>Status</dt><dd>Student</dd></div>
+        </dl>
       </div>
     </section>
 
     <section class="section container" id="skills">
       <div class="section-head reveal">
-        <p class="eyebrow">02 — Skills</p>
-        <h2>What I Work With</h2>
+        <p class="section-label">Skills</p>
+        <h2>What I work with</h2>
       </div>
-      <div class="skill-grid">
-        <article class="card skill-card reveal">
+      <ul class="skill-list">
+        <li class="reveal">
           <h3>Python</h3>
           <p>Writing simple, readable scripts and solving problems step by step.</p>
-        </article>
-        <article class="card skill-card reveal">
-          <h3>Data &amp; ML Basics</h3>
+        </li>
+        <li class="reveal">
+          <h3>Data &amp; ML basics</h3>
           <p>NumPy, pandas, and scikit-learn for small data experiments.</p>
-        </article>
-        <article class="card skill-card reveal">
+        </li>
+        <li class="reveal">
           <h3>Tools</h3>
           <p>Git, GitHub, and Jupyter Notebook for organizing and sharing work.</p>
-        </article>
-        <article class="card skill-card reveal">
-          <h3>Currently Learning</h3>
+        </li>
+        <li class="reveal">
+          <h3>Currently learning</h3>
           <p>Machine learning fundamentals, one small project at a time.</p>
-        </article>
-      </div>
+        </li>
+      </ul>
     </section>
 
     <section class="section container" id="projects">
       <div class="section-head reveal">
-        <p class="eyebrow">03 — Projects</p>
-        <h2>Learning Projects</h2>
+        <p class="section-label">Projects</p>
+        <h2>Learning projects</h2>
         <p class="section-note">
           Things I've built while learning Python, data, and machine learning.
-          They're still a work in progress — feedback is welcome.
+          Still a work in progress — feedback is welcome.
         </p>
       </div>
       <div class="project-grid">
-        <article class="card project-card reveal">
-          <div class="project-thumb thumb-1" aria-hidden="true">01</div>
+        <article class="project reveal">
+          <a class="project-media" href="https://github.com/Ryanakbarsangprogrammer/project-python/blob/main/belajar_scikit_learn8.ipynb" target="_blank" rel="noreferrer">
+            <img src="assets/digits-grid.png" alt="Nine handwritten digit samples from the notebook" loading="lazy">
+          </a>
           <div class="project-body">
-            <span class="learning-badge">Learning project</span>
+            <p class="project-meta">Learning project</p>
             <h3>Handwritten Digit Classification</h3>
             <p>A beginner image classification notebook that trains an SVM model to recognize handwritten digits from scikit-learn's built-in dataset.</p>
-            <ul class="tags">
-              <li>Python</li>
-              <li>scikit-learn</li>
-              <li>SVM</li>
-            </ul>
-            <a class="project-link" href="https://github.com/Ryanakbarsangprogrammer/project-python/blob/main/belajar_scikit_learn8.ipynb" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
+            <p class="project-tech">Python · scikit-learn · SVM</p>
+            <a class="project-link" href="https://github.com/Ryanakbarsangprogrammer/project-python/blob/main/belajar_scikit_learn8.ipynb" target="_blank" rel="noreferrer">View notebook <span aria-hidden="true">↗</span></a>
           </div>
         </article>
-        <article class="card project-card reveal">
-          <div class="project-thumb thumb-2" aria-hidden="true">02</div>
+        <article class="project reveal">
+          <a class="project-media" href="https://github.com/Ryanakbarsangprogrammer/project-python/blob/main/belajar_scikit_learn11.ipynb" target="_blank" rel="noreferrer">
+            <img src="assets/customer-segments.png" alt="Scatter plot of customer clusters from the notebook" loading="lazy">
+          </a>
           <div class="project-body">
-            <span class="learning-badge">Learning project</span>
-            <h3>Customer Segmentation with K-Means</h3>
+            <p class="project-meta">Learning project</p>
+            <h3>Customer Segmentation with <span class="nowrap">K-Means</span></h3>
             <p>An unsupervised learning notebook that groups mall customers into segments by annual income and age using K-Means and MinMaxScaler.</p>
-            <ul class="tags">
-              <li>Python</li>
-              <li>pandas</li>
-              <li>K-Means</li>
-            </ul>
-            <a class="project-link" href="https://github.com/Ryanakbarsangprogrammer/project-python/blob/main/belajar_scikit_learn11.ipynb" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
+            <p class="project-tech">Python · pandas · K-Means</p>
+            <a class="project-link" href="https://github.com/Ryanakbarsangprogrammer/project-python/blob/main/belajar_scikit_learn11.ipynb" target="_blank" rel="noreferrer">View notebook <span aria-hidden="true">↗</span></a>
           </div>
         </article>
-        <article class="card project-card reveal">
-          <div class="project-thumb thumb-3" aria-hidden="true">03</div>
+        <article class="project reveal">
+          <div class="project-media project-media-code">
+            <pre class="code-block"><code><span class="tok">import</span> tensorflow <span class="tok">as</span> tf
+
+scalar = tf.constant(<span class="num">8</span>)
+vector = tf.constant([<span class="num">2</span>, <span class="num">7</span>])
+matrix = tf.constant([[<span class="num">2</span>, <span class="num">6</span>, <span class="num">8</span>],
+                      [<span class="num">3</span>, <span class="num">2</span>, <span class="num">1</span>],
+                      [<span class="num">4</span>, <span class="num">2</span>, <span class="num">5</span>]])</code></pre>
+          </div>
           <div class="project-body">
-            <span class="learning-badge">Learning project</span>
+            <p class="project-meta">Learning project</p>
             <h3>Deep Learning with TensorFlow</h3>
             <p>A practice notebook covering TensorFlow basics — creating tensors, reshaping, indexing, and matrix operations.</p>
-            <ul class="tags">
-              <li>Python</li>
-              <li>TensorFlow</li>
-              <li>NumPy</li>
-            </ul>
-            <a class="project-link" href="https://github.com/Ryanakbarsangprogrammer/project-python/blob/main/Belajar_deep_learning1.ipynb" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">→</span></a>
+            <p class="project-tech">Python · TensorFlow · NumPy</p>
+            <a class="project-link" href="https://github.com/Ryanakbarsangprogrammer/project-python/blob/main/Belajar_deep_learning1.ipynb" target="_blank" rel="noreferrer">View notebook <span aria-hidden="true">↗</span></a>
           </div>
         </article>
       </div>
@@ -180,30 +173,38 @@
 
     <section class="section container" id="contact">
       <div class="section-head reveal">
-        <p class="eyebrow">04 — Contact</p>
-        <h2>Let's Connect</h2>
+        <p class="section-label">Contact</p>
+        <h2>Say hi or study together</h2>
       </div>
-      <div class="contact-card card reveal">
-        <div>
-          <h3>Say hi or study together?</h3>
-          <p>The easiest way to reach me is on Instagram. You can also check out my code on GitHub.</p>
+      <div class="contact-grid">
+        <div class="contact-intro reveal">
+          <p class="contact-lead">The easiest way to reach me is on Instagram.</p>
+          <p>You can also check out my code on GitHub — I'm always happy to learn from others.</p>
         </div>
-        <div class="contact-links">
-          <a class="contact-link" href="https://instagram.com/ryann_akbar_" target="_blank" rel="noreferrer">
-            Instagram <span>@ryann_akbar_</span>
-          </a>
-          <a class="contact-link" href="https://github.com/Ryanakbarsangprogrammer" target="_blank" rel="noreferrer">
-            GitHub <span>@Ryanakbarsangprogrammer</span>
-          </a>
-        </div>
+        <ul class="contact-list reveal">
+          <li>
+            <a href="https://instagram.com/ryann_akbar_" target="_blank" rel="noreferrer">
+              <span class="contact-name">Instagram</span>
+              <span class="contact-handle">@ryann_akbar_</span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ryanakbarsangprogrammer" target="_blank" rel="noreferrer">
+              <span class="contact-name">GitHub</span>
+              <span class="contact-handle">@Ryanakbarsangprogrammer</span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year"></span> Ryan Akbar. Built with care.</p>
-      <a href="#top">Back to top</a>
+      <p>© <span id="year"></span> Ryan Akbar. Built by hand.</p>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
 
