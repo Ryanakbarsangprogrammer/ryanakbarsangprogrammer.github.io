@@ -6,14 +6,14 @@ const closeMenu = () => {
   menu.classList.remove("open");
   toggle.classList.remove("active");
   toggle.setAttribute("aria-expanded", "false");
-  toggle.setAttribute("aria-label", "Buka menu");
+  toggle.setAttribute("aria-label", "Open menu");
 };
 
 toggle.addEventListener("click", () => {
   const open = menu.classList.toggle("open");
   toggle.classList.toggle("active", open);
   toggle.setAttribute("aria-expanded", String(open));
-  toggle.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+  toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
 });
 
 menu.querySelectorAll("a").forEach((link) => {

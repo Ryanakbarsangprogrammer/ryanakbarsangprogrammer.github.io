@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ryan Akbar | IT Student &amp; ML Learner</title>
   <meta name="description" content="Portfolio of Ryan Akbar, an Information Technology student from Indonesia exploring machine learning with Python.">
-  <meta name="theme-color" content="#0f100e">
+  <meta name="theme-color" content="#090c12">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -33,8 +33,8 @@
   <main id="top">
     <section class="hero container">
       <div class="hero-content reveal">
-        <h1>Ryan <em>Akbar</em></h1>
-        <p class="role">Information Technology Student</p>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Information Technology Student</p>
+        <h1>Ryan <span class="accent">Akbar</span></h1>
         <p class="hero-desc">
           IT student exploring machine learning with Python. Simple, curious,
           and always learning.
@@ -44,19 +44,30 @@
           <a class="btn btn-line" href="#contact">Get in touch</a>
         </div>
         <div class="hero-links">
-          <a href="https://instagram.com/ryann_akbar_" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/Ryanakbarsangprogrammer" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://instagram.com/ryann_akbar_" target="_blank" rel="noreferrer">
+            <span class="tech-icon tech-icon-instagram" aria-hidden="true"></span>Instagram
+          </a>
+          <a href="https://github.com/Ryanakbarsangprogrammer" target="_blank" rel="noreferrer">
+            <span class="tech-icon tech-icon-github" aria-hidden="true"></span>GitHub
+          </a>
         </div>
       </div>
 
       <aside class="hero-panel reveal" aria-label="Quick facts">
-        <div class="monogram" aria-hidden="true">RA<span>.</span></div>
+        <div class="panel-top">
+          <div class="monogram" aria-hidden="true">RA<span>.</span></div>
+          <span class="status"><span class="dot" aria-hidden="true"></span>Currently learning</span>
+        </div>
         <dl class="hero-facts">
           <div><dt>Focus</dt><dd>Machine Learning</dd></div>
           <div><dt>Tools</dt><dd>Python, scikit-learn</dd></div>
           <div><dt>Based in</dt><dd>Indonesia</dd></div>
           <div><dt>Status</dt><dd>Student</dd></div>
         </dl>
+        <div class="panel-foot">
+          <span class="mono">learning in public</span>
+          <a href="https://github.com/Ryanakbarsangprogrammer" target="_blank" rel="noreferrer">github ↗</a>
+        </div>
       </aside>
     </section>
 
@@ -96,24 +107,37 @@
         <p class="section-label">Skills</p>
         <h2>What I work with</h2>
       </div>
-      <ul class="skill-list">
-        <li class="reveal">
+      <div class="skill-grid">
+        <article class="skill-card reveal">
+          <div class="skill-icons">
+            <span class="tech-icon tech-icon-python" aria-hidden="true"></span>
+          </div>
           <h3>Python</h3>
           <p>Writing simple, readable scripts and solving problems step by step.</p>
-        </li>
-        <li class="reveal">
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icons">
+            <span class="tech-icon tech-icon-numpy" aria-hidden="true"></span>
+            <span class="tech-icon tech-icon-pandas" aria-hidden="true"></span>
+            <span class="tech-icon tech-icon-scikitlearn" aria-hidden="true"></span>
+          </div>
           <h3>Data &amp; ML basics</h3>
           <p>NumPy, pandas, and scikit-learn for small data experiments.</p>
-        </li>
-        <li class="reveal">
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icons">
+            <span class="tech-icon tech-icon-git" aria-hidden="true"></span>
+            <span class="tech-icon tech-icon-github" aria-hidden="true"></span>
+            <span class="tech-icon tech-icon-jupyter" aria-hidden="true"></span>
+          </div>
           <h3>Tools</h3>
           <p>Git, GitHub, and Jupyter Notebook for organizing and sharing work.</p>
-        </li>
-        <li class="reveal">
-          <h3>Currently learning</h3>
-          <p>Machine learning fundamentals, one small project at a time.</p>
-        </li>
-      </ul>
+        </article>
+      </div>
+      <div class="learning-strip reveal">
+        <span class="tech-icon tech-icon-tensorflow" aria-hidden="true"></span>
+        <p><strong>Currently learning:</strong> machine learning fundamentals, one small project at a time.</p>
+      </div>
     </section>
 
     <section class="section container" id="projects">
@@ -184,15 +208,21 @@ matrix = tf.constant([[<span class="num">2</span>, <span class="num">6</span>, <
         <ul class="contact-list reveal">
           <li>
             <a href="https://instagram.com/ryann_akbar_" target="_blank" rel="noreferrer">
-              <span class="contact-name">Instagram</span>
-              <span class="contact-handle">@ryann_akbar_</span>
+              <span class="tech-icon tech-icon-instagram" aria-hidden="true"></span>
+              <span class="contact-text">
+                <span class="contact-name">Instagram</span>
+                <span class="contact-handle">@ryann_akbar_</span>
+              </span>
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a href="https://github.com/Ryanakbarsangprogrammer" target="_blank" rel="noreferrer">
-              <span class="contact-name">GitHub</span>
-              <span class="contact-handle">@Ryanakbarsangprogrammer</span>
+              <span class="tech-icon tech-icon-github" aria-hidden="true"></span>
+              <span class="contact-text">
+                <span class="contact-name">GitHub</span>
+                <span class="contact-handle">@Ryanakbarsangprogrammer</span>
+              </span>
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </a>
           </li>
